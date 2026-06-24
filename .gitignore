@@ -1,0 +1,29 @@
+# Virtual Environment
+.venv/
+ragvenv/
+env/
+ENV/
+venv/
+
+# Environment Variables 
+.env
+
+# Python Caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local Project Data & Databases
+
+data/*
+!data/.gitkeep
+vectorstore/*
+!vectorstore/.gitkeep
+
+# IDE and System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
